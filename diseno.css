@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+* {
+  font-family: "Roboto Slab", serif;
+}
+
+
+header {
+  width: 100%;
+  padding: 20px 400px;
+
+}
+
+.logo img {
+  width: 40px;
+  height: auto;
+}
+
+.logo h2 {
+  display: inline-block;
+  font-size: 20;
+  margin-left: 10px;
+  margin-right: 100px;
+  color: rgb(65, 55, 55);
+}
+
+nav {
+  display: inline-block;
+}
+
+
+nav li {
+  display: inline-block;
+  margin-left: 60px;
+}
+
+nav ul li a {
+  color: #989797;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.sign_up {
+  padding: 15px 25px;
+  background: #3daaf5;
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 10px;
+  margin-left: 70px;
+}
+
+.parrafo1 {
+  position: relative;
+  margin-top: 300px;
+  margin-left: 400px;
+}
+
+.parrafo h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #222;
+}
+
+.parrafo p {
+  position: relative;
+  margin: 25px 0;
+  font-size: 15px;
+  color: #666;
+  line-height: 30px;
+}
+
+.boton_started {
+  position: absolute;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #239ff1;
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.persona_img img{
+  position: absolute;
+  width: 35%;
+  height: auto;
+  margin-left: 55%;
+  top: 25%;
+}
+
